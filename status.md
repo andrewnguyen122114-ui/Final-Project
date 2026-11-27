@@ -1,14 +1,16 @@
 # Status Report
 
-#### Andrew Nguyen
+#### Name
 
-TODO
+Andrew Nguyen
 
-#### Andrew Nguyen
+#### Section Leader Name
 
-TODO
+Andrew Nguyen
 
-#### Tennis Elo Model
+#### Project Title
+
+Tennis Elo Model
 
 \---
 
