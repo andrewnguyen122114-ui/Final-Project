@@ -1,9 +1,4 @@
 """Basic tennis Elo using local TennisMyLife ATP Tour CSV files.
-
-Put 2025.csv and 2026.csv beside this file, then run:
-    python basic_elo.py
-
-This script uses only Python's standard library.
 """
 
 import csv
